@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundWave Festival 2026 - Inscricao</title>
+  <style>
+    /* ===== RESET & BASE ===== */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --cor-fundo: #0a0a0a;
+      --cor-superficie: #141414;
+      --cor-borda: #262626;
+      --cor-texto: #f5f5f5;
+      --cor-texto-secundario: #a3a3a3;
+      --cor-destaque: #e11d48;
+      --cor-destaque-hover: #be123c;
+      --cor-cyan: #06b6d4;
+      --fonte-titulo: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      --fonte-corpo: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--fonte-corpo);
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--cor-cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== HEADER / NAVEGACAO ===== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      background-color: rgba(10, 10, 10, 0.9);
+      border-bottom: 1px solid var(--cor-borda);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: var(--fonte-titulo);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--cor-texto);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      color: var(--cor-destaque);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+    }
+
+    nav ul li a {
+      color: var(--cor-texto-secundario);
+      font-size: 14px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--cor-texto);
+      text-decoration: none;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.4;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        to bottom,
+        rgba(10, 10, 10, 0.6) 0%,
+        rgba(10, 10, 10, 0.95) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 24px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      padding: 6px 16px;
+      background-color: var(--cor-destaque);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border-radius: 4px;
+      margin-bottom: 24px;
+    }
+
+    .hero-content h1 {
+      font-family: var(--fonte-titulo);
+      font-size: 72px;
+      font-weight: 900;
+      line-height: 1.05;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: -1px;
+    }
+
+    .hero-content h1 span {
+      color: var(--cor-destaque);
+    }
+
+    .hero-content p {
+      font-size: 20px;
+      color: var(--cor-texto-secundario);
+      margin-bottom: 40px;
+      max-width: 560px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 16px 48px;
+      background-color: var(--cor-destaque);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--cor-destaque-hover);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    /* ===== SECOES ===== */
+    .secao {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 100px 24px;
+    }
+
+    .secao-titulo {
+      font-family: var(--fonte-titulo);
+      font-size: 40px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .secao-subtitulo {
+      font-size: 16px;
+      color: var(--cor-texto-secundario);
+      margin-bottom: 48px;
+      max-width: 600px;
+    }
+
+    .secao-linha {
+      width: 60px;
+      height: 4px;
+      background-color: var(--cor-destaque);
+      margin-bottom: 24px;
+      border-radius: 2px;
+    }
+
+    /* ===== MULTIMIDIA ===== */
+    .multimidia-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .multimidia-video {
+      grid-column: 1 / -1;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--cor-borda);
+      background-color: var(--cor-superficie);
+    }
+
+    .multimidia-video iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      border: none;
+    }
+
+    .multimidia-imagem {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--cor-borda);
+    }
+
+    .multimidia-imagem img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .multimidia-imagem:hover img {
+      transform: scale(1.05);
+    }
+
+    .multimidia-audio {
+      background-color: var(--cor-superficie);
+      border: 1px solid var(--cor-borda);
+      border-radius: 12px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .multimidia-audio h3 {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .multimidia-audio p {
+      font-size: 14px;
+      color: var(--cor-texto-secundario);
+    }
+
+    .multimidia-audio audio {
+      width: 100%;
+      margin-top: 8px;
+      border-radius: 8px;
+    }
+
+    /* ===== TABELA DE HORARIOS ===== */
+    .tabela-bg {
+      background-color: var(--cor-superficie);
+      border-top: 1px solid var(--cor-borda);
+      border-bottom: 1px solid var(--cor-borda);
+    }
+
+    .tabela-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead {
+      background-color: var(--cor-destaque);
+    }
+
+    thead th {
+      padding: 16px 24px;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #fff;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid var(--cor-borda);
+      transition: background-color 0.2s;
+    }
+
+    tbody tr:hover {
+      background-color: rgba(225, 29, 72, 0.08);
+    }
+
+    tbody td {
+      padding: 20px 24px;
+      font-size: 15px;
+    }
+
+    .palco-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .palco-principal {
+      background-color: rgba(225, 29, 72, 0.15);
+      color: var(--cor-destaque);
+      border: 1px solid rgba(225, 29, 72, 0.3);
+    }
+
+    .palco-sunset {
+      background-color: rgba(6, 182, 212, 0.15);
+      color: var(--cor-cyan);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+    }
+
+    .palco-indie {
+      background-color: rgba(245, 245, 245, 0.1);
+      color: var(--cor-texto-secundario);
+      border: 1px solid var(--cor-borda);
+    }
+
+    /* ===== FORMULARIO ===== */
+    .formulario-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .formulario-info h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .formulario-info p {
+      color: var(--cor-texto-secundario);
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .info-lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .info-lista li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--cor-texto-secundario);
+    }
+
+    .info-lista li .icone {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: rgba(225, 29, 72, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--cor-destaque);
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .formulario-card {
+      background-color: var(--cor-superficie);
+      border: 1px solid var(--cor-borda);
+      border-radius: 16px;
+      padding: 40px;
+    }
+
+    .formulario-card h3 {
+      font-family: var(--fonte-titulo);
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 32px;
+    }
+
+    .campo-grupo {
+      margin-bottom: 24px;
+    }
+
+    .campo-grupo label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--cor-texto-secundario);
+      margin-bottom: 8px;
+    }
+
+    .campo-grupo input[type="text"],
+    .campo-grupo input[type="email"],
+    .campo-grupo input[type="tel"] {
+      width: 100%;
+      padding: 14px 16px;
+      background-color: var(--cor-fundo);
+      border: 1px solid var(--cor-borda);
+      border-radius: 8px;
+      color: var(--cor-texto);
+      font-size: 15px;
+      font-family: var(--fonte-corpo);
+      transition: border-color 0.3s;
+    }
+
+    .campo-grupo input[type="text"]:focus,
+    .campo-grupo input[type="email"]:focus,
+    .campo-grupo input[type="tel"]:focus {
+      outline: none;
+      border-color: var(--cor-destaque);
+    }
+
+    .campo-grupo input::placeholder {
+      color: #555;
+    }
+
+    .radio-grupo {
+      margin-bottom: 24px;
+    }
+
+    .radio-grupo p {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--cor-texto-secundario);
+      margin-bottom: 12px;
+    }
+
+    .radio-opcoes {
+      display: flex;
+      gap: 12px;
+    }
+
+    .radio-opcoes label {
+      flex: 1;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .radio-opcoes input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .radio-card {
+      display: block;
+      padding: 16px;
+      background-color: var(--cor-fundo);
+      border: 2px solid var(--cor-borda);
+      border-radius: 10px;
+      text-align: center;
+      transition: border-color 0.3s, background-color 0.3s;
+    }
+
+    .radio-card .radio-nome {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--cor-texto);
+    }
+
+    .radio-card .radio-preco {
+      display: block;
+      font-size: 12px;
+      color: var(--cor-texto-secundario);
+    }
+
+    .radio-opcoes input[type="radio"]:checked + .radio-card {
+      border-color: var(--cor-destaque);
+      background-color: rgba(225, 29, 72, 0.08);
+    }
+
+    .radio-opcoes input[type="radio"]:hover + .radio-card {
+      border-color: var(--cor-destaque);
+    }
+
+    .checkbox-grupo {
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .checkbox-grupo input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--cor-destaque);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .checkbox-grupo label {
+      font-size: 14px;
+      color: var(--cor-texto-secundario);
+      cursor: pointer;
+    }
+
+    .btn-enviar {
+      width: 100%;
+      padding: 16px;
+      background-color: var(--cor-destaque);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: var(--fonte-corpo);
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-enviar:hover {
+      background-color: var(--cor-destaque-hover);
+      transform: translateY(-2px);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      border-top: 1px solid var(--cor-borda);
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--cor-texto-secundario);
+      letter-spacing: 0.5px;
+    }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width: 768px) {
+      nav ul {
+        gap: 16px;
+      }
+
+      nav ul li a {
+        font-size: 12px;
+      }
+
+      .hero-content h1 {
+        font-size: 40px;
+      }
+
+      .hero-content p {
+        font-size: 16px;
+      }
+
+      .multimidia-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .formulario-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .radio-opcoes {
+        flex-direction: column;
+      }
+
+      thead th,
+      tbody td {
+        padding: 12px 16px;
+        font-size: 13px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-container {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .hero-content h1 {
+        font-size: 32px;
+      }
+
+      .formulario-card {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">Sound<span>Wave</span></div>
+      <nav>
+        <ul>
+          <li><a href="#multimidia">Midia</a></li>
+          <li><a href="#programacao">Shows</a></li>
+          <li><a href="#inscricao">Inscricao</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <img
+      src="https://i.pinimg.com/736x/26/6e/c1/266ec1a8dc81470dfbe9c0647a8ae3d4.jpg"
+      alt="Publico em festival de musica com luzes coloridas"
+      class="hero-bg"
+    />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">15 - 17 Agosto 2026</span>
+      <h1>Sound<span>Wave</span><br />Festival</h1>
+      <p>
+        Tres dias de musica, arte e experiencias inesqueciveis.
+        Garanta seu lugar no maior festival do Brasil.
+      </p>
+      <a href="#inscricao" class="btn-primary">Inscreva-se Agora</a>
+    </div>
+  </section>
+
+  <!-- ===== MULTIMIDIA ===== -->
+  <section class="secao" id="multimidia">
+    <div class="secao-linha"></div>
+    <h2 class="secao-titulo">Viva a Experiencia</h2>
+    <p class="secao-subtitulo">
+      Confira o que te espera: video da edicao anterior, galeria e uma amostra sonora do festival.
+    </p>
+
+    <div class="multimidia-grid">
+      <!-- VIDEO -->
+      <div class="multimidia-video">
+        <iframe
+          src="https://www.youtube.com/embed/m226f2reF28?si=tH-Fwd-Re2Hl9v34"
+          title="Video promocional do SoundWave Festival"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- IMAGEM -->
+      <div class="multimidia-imagem">
+        <img
+          src="https://i.pinimg.com/736x/26/6e/c1/266ec1a8dc81470dfbe9c0647a8ae3d4.jpg"
+          alt="Palco principal do SoundWave Festival iluminado"
+        />
+      </div>
+
+      <!-- AUDIO -->
+      <div class="multimidia-audio">
+        <h3>Ouca o Hino do Festival</h3>
+        <p>Uma amostra do som que vai dominar os palcos do SoundWave 2026.</p>
+        <audio controls>
+          <source
+            src="anos-luz.mp3"
+            type="audio/mpeg"
+          />
+          Seu navegador nao suporta o elemento de audio.
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMACAO ===== -->
+  <section class="tabela-bg" id="programacao">
+    <div class="secao">
+      <div class="secao-linha"></div>
+      <h2 class="secao-titulo">Programacao dos Shows</h2>
+      <p class="secao-subtitulo">
+        Confira os horarios e planeje sua experiencia completa no festival.
+      </p>
+
+      <div class="tabela-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Horario</th>
+              <th>Artista</th>
+              <th>Palco</th>
+              <th>Dia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>16:00</td>
+              <td>DJ Nova</td>
+              <td><span class="palco-tag palco-sunset">Sunset</span></td>
+              <td>Sexta - 15/08</td>
+            </tr>
+            <tr>
+              <td>18:00</td>
+              <td>Os Amplificadores</td>
+              <td><span class="palco-tag palco-indie">Indie</span></td>
+              <td>Sexta - 15/08</td>
+            </tr>
+            <tr>
+              <td>21:00</td>
+              <td>Marina Costa</td>
+              <td><span class="palco-tag palco-principal">Principal</span></td>
+              <td>Sexta - 15/08</td>
+            </tr>
+            <tr>
+              <td>16:30</td>
+              <td>Coletivo Beats</td>
+              <td><span class="palco-tag palco-sunset">Sunset</span></td>
+              <td>Sabado - 16/08</td>
+            </tr>
+            <tr>
+              <td>19:00</td>
+              <td>Banda Horizonte</td>
+              <td><span class="palco-tag palco-principal">Principal</span></td>
+              <td>Sabado - 16/08</td>
+            </tr>
+            <tr>
+              <td>22:00</td>
+              <td>Luiza Andrade</td>
+              <td><span class="palco-tag palco-principal">Principal</span></td>
+              <td>Sabado - 16/08</td>
+            </tr>
+            <tr>
+              <td>17:00</td>
+              <td>Trio Acustico</td>
+              <td><span class="palco-tag palco-indie">Indie</span></td>
+              <td>Domingo - 17/08</td>
+            </tr>
+            <tr>
+              <td>20:00</td>
+              <td>Rafael Mendes</td>
+              <td><span class="palco-tag palco-sunset">Sunset</span></td>
+              <td>Domingo - 17/08</td>
+            </tr>
+            <tr>
+              <td>23:00</td>
+              <td>Matue</td>
+              <td><span class="palco-tag palco-principal">Principal</span></td>
+              <td>Domingo - 17/08</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSCRICAO ===== -->
+  <section class="secao" id="inscricao">
+    <div class="secao-linha"></div>
+    <h2 class="secao-titulo">Garanta seu Ingresso</h2>
+    <p class="secao-subtitulo">
+      Preencha o formulario abaixo e garanta sua vaga no SoundWave Festival 2026.
+    </p>
+
+    <div class="formulario-wrapper">
+      <!-- INFO LATERAL -->
+      <div class="formulario-info">
+        <h3>Por que participar?</h3>
+        <p>
+          O SoundWave Festival reune os maiores nomes da musica em tres dias
+          de shows incriveis, gastronomia e experiencias imersivas.
+        </p>
+        <ul class="info-lista">
+          <li>
+            <span class="icone">&#9835;</span>
+            Mais de 30 artistas em 3 palcos
+          </li>
+          <li>
+            <span class="icone">&#9733;</span>
+            Area VIP com open bar e lounge
+          </li>
+          <li>
+            <span class="icone">&#9788;</span>
+            Food trucks e feira de artesanato
+          </li>
+          <li>
+            <span class="icone">&#9829;</span>
+            Camping e experiencias ao ar livre
+          </li>
+        </ul>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="formulario-card">
+        <h3>Formulario de Inscricao</h3>
+        <form action="#" method="post">
+          <div class="campo-grupo">
+            <label for="nome">Nome Completo</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Seu nome completo"
+              required
+            />
+          </div>
+
+          <div class="campo-grupo">
+            <label for="email">E-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seuemail@exemplo.com"
+              required
+            />
+          </div>
+
+          <div class="campo-grupo">
+            <label for="telefone">Telefone</label>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              placeholder="(11) 99999-9999"
+              required
+            />
+          </div>
+
+          <div class="radio-grupo">
+            <p>Tipo de Ingresso</p>
+            <div class="radio-opcoes">
+              <label>
+                <input type="radio" name="ingresso" value="pista" required />
+                <span class="radio-card">
+                  <span class="radio-nome">Pista</span>
+                  <span class="radio-preco">R$ 180,00</span>
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="ingresso" value="vip" />
+                <span class="radio-card">
+                  <span class="radio-nome">VIP</span>
+                  <span class="radio-preco">R$ 450,00</span>
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="ingresso" value="camarote" />
+                <span class="radio-card">
+                  <span class="radio-nome">Camarote</span>
+                  <span class="radio-preco">R$ 1100,00</span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="checkbox-grupo">
+            <input
+              type="checkbox"
+              id="atualizacoes"
+              name="atualizacoes"
+            />
+            <label for="atualizacoes">
+              Receber atualizacoes por e-mail
+            </label>
+          </div>
+
+          <button type="submit" class="btn-enviar">
+            Enviar Inscricao
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>2026 SoundWave Festival. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
